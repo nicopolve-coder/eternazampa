@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenotazione Loculo | Eterna Zampa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+<div class="logo">🐾 Eterna Zampa</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="servizi.html">Servizi</a>
+<a href="prenotazione-funerale.html">Prenota Funerale</a>
+<a href="prenotazione-loculo.html" class="cta">Prenota Loculo</a>
+<a href="contatti.html">Contatti</a>
+</nav>
+</header>
+
+
+<section class="content form-page">
+<h1>Prenotazione Loculo</h1>
+<p class="form-intro">Riserva uno spazio commemorativo dedicato, curato nel tempo e rispettoso del ricordo del tuo animale.</p>
+
+
+<form class="premium-form" action="loculo.php" method="POST">
+<fieldset>
+<legend>Dati del proprietario</legend>
+<input type="text" name="nome" placeholder="Nome e cognome" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="tel" name="telefono" placeholder="Telefono" required>
+</fieldset>
+
+
+<fieldset>
+<legend>Dati dell’animale</legend>
+<input type="text" name="animale" placeholder="Nome dell’animale" required>
+</fieldset>
+
+
+<fieldset>
+<legend>Durata loculo</legend>
+<select name="durata" required>
+<option value="">Seleziona la durata</option>
+<option value="1_anno">1 anno – €120</option>
+<option value="5_anni">5 anni – €500</option>
+<option value="perpetuo">Perpetuo – su richiesta</option>
+</select>
+</fieldset>
+
+
+<fieldset>
+<legend>Messaggio commemorativo (opzionale)</legend>
+<textarea name="messaggio" rows="3" placeholder="Una dedica, una frase, un pensiero..."></textarea>
+</fieldset>
+
+
+<label class="privacy">
+<input type="checkbox" required>
+Accetto la Privacy Policy
+</label>
+
+
+<button type="submit" class="btn-primary">Prenota loculo</button>
+</form>
+</section>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenota Loculo - Eterna Zampa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+<div class="logo">🐾 Eterna Zampa</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="servizi.html">Servizi</a>
+<a href="prenotazione-funerale.html">Prenota Funerale</a>
+<a href="prenotazione-loculo.html" class="cta">Prenota Loculo</a>
+<a href="contatti.html">Contatti</a>
+</nav>
+</header>
+
+
+<section class="content">
+<h2>Prenotazione Loculo</h2>
+<form action="loculo.php" method="POST">
+<input type="text" name="proprietario" placeholder="Nome del proprietario" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="animale" placeholder="Nome dell'animale" required>
+<select name="durata">
+<option>1 anno</option>
+<option>5 anni</option>
+<option>Perpetuo</option>
+</select>
+<button>Prenota Loculo</button>
+</form>
+</section>
+</body>
+</html>

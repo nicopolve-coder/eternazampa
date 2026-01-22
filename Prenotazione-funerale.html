@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenotazione Funerale | Eterna Zampa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+<div class="logo">🐾 Eterna Zampa</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="servizi.html">Servizi</a>
+<a href="prenotazione-funerale.html" class="cta">Prenota Funerale</a>
+<a href="prenotazione-loculo.html">Prenota Loculo</a>
+<a href="contatti.html">Contatti</a>
+</nav>
+</header>
+<section class="content form-page">
+<h1>Prenotazione Funerale</h1>
+<p class="form-intro">Compila il modulo con calma. Un nostro incaricato ti contatterà per confermare ogni dettaglio con discrezione e rispetto.</p>
+
+
+<form class="premium-form" action="funerale.php" method="POST">
+<fieldset>
+<legend>Dati del proprietario</legend>
+<input type="text" name="nome" placeholder="Nome e cognome" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="tel" name="telefono" placeholder="Telefono" required>
+</fieldset>
+
+
+<fieldset>
+<legend>Dati dell’animale</legend>
+<input type="text" name="animale" placeholder="Nome dell’animale" required>
+<input type="text" name="specie" placeholder="Specie (es. cane, gatto)">
+</fieldset>
+<fieldset>
+<legend>Servizio richiesto</legend>
+<select name="tipo_funerale" required>
+<option value="">Seleziona il servizio</option>
+<option value="funerale_completo">Funerale completo</option>
+<option value="cremazione_singola">Cremazione singola</option>
+<option value="sepoltura">Sepoltura</option>
+</select>
+<input type="date" name="data" required>
+</fieldset>
+
+
+<fieldset>
+<legend>Note aggiuntive</legend>
+<textarea name="note" rows="4" placeholder="Richieste particolari, messaggi commemorativi, preferenze..."></textarea>
+</fieldset>
+
+
+<label class="privacy">
+<input type="checkbox" required>
+Dichiaro di aver letto e accettato la Privacy Policy
+</label>
+
+
+<button type="submit" class="btn-primary">Conferma prenotazione</button>
+</form>
+</section>
+</body>
+</html>

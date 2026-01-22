@@ -1,0 +1,260 @@
+/* ===============================
+   ETERNA ZAMPA – STYLE.CSS PREMIUM
+   =============================== */
+
+/* RESET BASE */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* COLORI BRAND */
+:root {
+  --beige: #f7f2ec;
+  --beige-scuro: #e6d5c3;
+  --marrone: #8b623c;
+  --marrone-scuro: #4b3b2a;
+  --bianco: #ffffff;
+}
+
+/* BODY */
+body {
+  font-family: "Georgia", serif;
+  background-color: var(--beige);
+  color: var(--marrone-scuro);
+  line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: var(--beige-scuro);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--marrone-scuro);
+  font-weight: 600;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.navbar .cta {
+  background-color: var(--marrone);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background: url("https://images.unsplash.com/photo-1517849845537-4d257902454a")
+    center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 45px;
+  border-radius: 25px;
+  text-align: center;
+  max-width: 750px;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero-text h1 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+}
+
+/* BOTTONI */
+.btn-primary {
+  display: inline-block;
+  margin-top: 25px;
+  background-color: var(--marrone);
+  color: white;
+  padding: 14px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #6f4e2e;
+}
+
+/* SEZIONI */
+.content {
+  padding: 80px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.content h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.card {
+  background-color: var(--bianco);
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* SEZIONE PERCHÉ SCEGLIERCI */
+.highlight {
+  background-color: var(--beige-scuro);
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.icon-box {
+  font-size: 1.1rem;
+  padding: 20px;
+}
+
+/* TESTIMONIANZE */
+.testimonials {
+  background-color: var(--bianco);
+  padding: 80px 40px;
+  text-align: center;
+}
+
+blockquote {
+  font-style: italic;
+  max-width: 750px;
+  margin: 30px auto;
+}
+
+blockquote span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* CTA FINALE */
+.cta-section {
+  background-color: var(--marrone);
+  color: white;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+/* FORM */
+form {
+  background-color: var(--bianco);
+  padding: 40px;
+  border-radius: 25px;
+  max-width: 550px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+select,
+textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #c0a98e;
+  font-family: inherit;
+}
+
+button {
+  background-color: var(--marrone);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6f4e2e;
+}
+
+/* FOOTER */
+footer {
+  background-color: var(--beige-scuro);
+  padding: 30px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ANIMAZIONI */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar a {
+    margin: 10px 0;
+  }
+
+  .hero-text h1 {
+    font-size: 1.9rem;
+  }
+}
